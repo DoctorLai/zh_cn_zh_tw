@@ -107,13 +107,14 @@ convertToTraditionalChinese("软件和内存", { words }); // "軟體和記憶�
 
 ### detectChinese(text)
 
-Returns `"zh-CN"` for Simplified Chinese and `"zh-TW"` for Traditional Chinese. If a text has
-characters of both, the larger number wins. The result is `null` if there is nothing to tell them
-apart.
+Returns `"zh-CN"` for Simplified Chinese and `"zh-TW"` for Traditional Chinese. It compares how many
+characters would change in each direction and returns `null` on a tie, including when neither
+conversion changes the text.
 
 ```js
 detectChinese("头发"); // "zh-CN"
 detectChinese("頭髮"); // "zh-TW"
+detectChinese("头发頭髮"); // null
 detectChinese("你好"); // null
 ```
 
@@ -169,13 +170,15 @@ about 500 KB after compression.
 
 ## Development
 
+Use the Node.js version in [`.nvmrc`](.nvmrc) for the development tools.
+
 ```sh
-npm install
+npm ci
 npm run check
 ```
 
-`npm run check` runs everything that CI runs: formatting, linting, types, tests with a minimum
-coverage, the build of the website and a smoke test. [CONTRIBUTING.md](CONTRIBUTING.md) lists the
+`npm run check` verifies formatting, runs ESLint and TypeScript, enforces 80% test coverage, builds
+the website and runs a smoke test on your Node.js version. [CONTRIBUTING.md](CONTRIBUTING.md) lists the
 other commands and explains how to change the dictionaries or add a translation.
 
 ## More

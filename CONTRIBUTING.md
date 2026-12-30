@@ -6,13 +6,13 @@ that we can agree on the direction before you spend time on it. Everyone who tak
 
 ## Getting started
 
-The development tools need Node.js 22.13 or later. [`.nvmrc`](.nvmrc) has the version that CI uses, so
-`nvm use` selects it.
+Use `nvm use` to select the version of Node.js in [`.nvmrc`](.nvmrc). The development tools support
+Node.js 22 (22.13 or later), 24 and 26. The package itself still runs on Node.js 14 and later.
 
 ```sh
 git clone https://github.com/DoctorLai/zh_cn_zh_tw.git
 cd zh_cn_zh_tw
-npm install
+npm ci
 npm run check
 ```
 
@@ -111,5 +111,12 @@ This is for maintainers.
 1. In a pull request, set the new version with `npm version <version> --no-git-tag-version` and
    describe it in `CHANGELOG.md`.
 2. Merge the pull request. This also deploys the website.
-3. On an up-to-date `main`, run `npm publish`. It runs all checks first.
-4. Create a GitHub release with the tag `v<version>`.
+3. From a clean, up-to-date `main`, run `npm ci` and `npm publish --dry-run`. Check the version and
+   the list of files in the package.
+4. Publish to npm, then create the GitHub release from the same commit:
+
+   ```sh
+   version=$(node -p "require('./package.json').version")
+   npm publish --access public &&
+     gh release create "v$version" --target "$(git rev-parse HEAD)" --generate-notes
+   ```

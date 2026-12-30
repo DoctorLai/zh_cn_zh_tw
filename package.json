@@ -1,6 +1,6 @@
 {
   "name": "zh_cn_zh_tw",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Convert between Simplified Chinese (zh-CN) and Traditional Chinese (zh-TW) in Node.js, the browser or the terminal, word by word and without dependencies",
   "keywords": [
     "chinese",

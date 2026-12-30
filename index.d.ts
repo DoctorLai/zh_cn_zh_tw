@@ -16,6 +16,7 @@ export interface Options {
  * @example
  * convertToSimplifiedChinese('乾淨的頭髮'); // '干净的头发'
  */
+export function convertToSimplifiedChinese(text: string): string;
 export function convertToSimplifiedChinese(
   text: string,
   options?: Options,
@@ -28,6 +29,7 @@ export function convertToSimplifiedChinese(
  * @example
  * convertToTraditionalChinese('干净的头发'); // '乾淨的頭髮'
  */
+export function convertToTraditionalChinese(text: string): string;
 export function convertToTraditionalChinese(
   text: string,
   options?: Options,
