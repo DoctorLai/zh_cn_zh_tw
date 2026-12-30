@@ -1,0 +1,23 @@
+{
+  "title": "Basitleştirilmiş ve Geleneksel Çince Dönüştürücü",
+  "tagline": "Çince metinleri basitleştirilmiş ve geleneksel karakterler arasında dönüştürün.",
+  "language": "Dil",
+  "darkMode": "Koyu mod",
+  "convertTo": "Şuna dönüştür",
+  "automatic": "Otomatik",
+  "traditional": "Geleneksel Çince",
+  "simplified": "Basitleştirilmiş Çince",
+  "input": "Çince metin",
+  "inputPlaceholder": "Çince metin yazın veya yapıştırın",
+  "example": "Örnek",
+  "clear": "Temizle",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "usage": "Kodunuzda kullanın",
+  "docs": "Belgeler",
+  "privacy": "Metniniz tarayıcınızda kalır.",
+  "privacyLink": "Gizlilik",
+  "source": "Kaynak kodu",
+  "issues": "Sorun bildir",
+  "version": "Sürüm:"
+}

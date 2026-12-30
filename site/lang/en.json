@@ -1,0 +1,23 @@
+{
+  "title": "Simplified and Traditional Chinese Converter",
+  "tagline": "Convert Chinese text between Simplified and Traditional characters.",
+  "language": "Language",
+  "darkMode": "Dark mode",
+  "convertTo": "Convert to",
+  "automatic": "Automatic",
+  "traditional": "Traditional Chinese",
+  "simplified": "Simplified Chinese",
+  "input": "Chinese text",
+  "inputPlaceholder": "Type or paste Chinese text",
+  "example": "Example",
+  "clear": "Clear",
+  "copy": "Copy",
+  "copied": "Copied",
+  "usage": "Use it in your code",
+  "docs": "Documentation",
+  "privacy": "Your text stays in your browser.",
+  "privacyLink": "Privacy",
+  "source": "Source code",
+  "issues": "Report a problem",
+  "version": "Version:"
+}

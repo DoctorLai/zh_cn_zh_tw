@@ -1,0 +1,23 @@
+{
+  "title": "簡体字・繁体字変換",
+  "tagline": "中国語のテキストを簡体字と繁体字の間で変換します。",
+  "language": "言語",
+  "darkMode": "ダークモード",
+  "convertTo": "変換先",
+  "automatic": "自動",
+  "traditional": "中国語（繁体字）",
+  "simplified": "中国語（簡体字）",
+  "input": "中国語テキスト",
+  "inputPlaceholder": "中国語テキストを入力または貼り付け",
+  "example": "例文",
+  "clear": "クリア",
+  "copy": "コピー",
+  "copied": "コピーしました",
+  "usage": "コードで使う",
+  "docs": "ドキュメント",
+  "privacy": "テキストがブラウザーの外に送信されることはありません。",
+  "privacyLink": "プライバシー",
+  "source": "ソースコード",
+  "issues": "問題を報告",
+  "version": "バージョン:"
+}

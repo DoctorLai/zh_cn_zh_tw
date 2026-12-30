@@ -1,0 +1,23 @@
+{
+  "title": "Konwerter chińskiego uproszczonego i tradycyjnego",
+  "tagline": "Zamieniaj chiński tekst między znakami uproszczonymi a tradycyjnymi.",
+  "language": "Język",
+  "darkMode": "Tryb ciemny",
+  "convertTo": "Zamień na",
+  "automatic": "Automatycznie",
+  "traditional": "Chiński tradycyjny",
+  "simplified": "Chiński uproszczony",
+  "input": "Tekst chiński",
+  "inputPlaceholder": "Wpisz lub wklej chiński tekst",
+  "example": "Przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "usage": "Użyj w swoim kodzie",
+  "docs": "Dokumentacja",
+  "privacy": "Twój tekst nie opuszcza przeglądarki.",
+  "privacyLink": "Prywatność",
+  "source": "Kod źródłowy",
+  "issues": "Zgłoś problem",
+  "version": "Wersja:"
+}

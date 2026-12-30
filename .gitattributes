@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# The dictionaries are data, so they do not count towards the repository's language statistics.
+data/** linguist-vendored
+
+package-lock.json linguist-generated

@@ -1,0 +1,23 @@
+{
+  "title": "중국어 간체 번체 변환",
+  "tagline": "중국어 텍스트를 간체와 번체로 서로 변환합니다.",
+  "language": "언어",
+  "darkMode": "다크 모드",
+  "convertTo": "변환 대상",
+  "automatic": "자동",
+  "traditional": "중국어(번체)",
+  "simplified": "중국어(간체)",
+  "input": "중국어 텍스트",
+  "inputPlaceholder": "중국어 텍스트를 입력하거나 붙여넣으세요",
+  "example": "예문",
+  "clear": "지우기",
+  "copy": "복사",
+  "copied": "복사됨",
+  "usage": "코드에서 사용하기",
+  "docs": "문서",
+  "privacy": "입력한 텍스트는 브라우저를 벗어나지 않습니다.",
+  "privacyLink": "개인정보 보호",
+  "source": "소스 코드",
+  "issues": "문제 신고",
+  "version": "버전:"
+}

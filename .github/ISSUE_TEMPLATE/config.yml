@@ -1,0 +1,7 @@
+contact_links:
+  - name: Question
+    url: https://github.com/DoctorLai/zh_cn_zh_tw/discussions
+    about: Ask how to use the package or share what you made with it
+  - name: Security problem
+    url: https://github.com/DoctorLai/zh_cn_zh_tw/security/advisories/new
+    about: Report a vulnerability in private

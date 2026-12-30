@@ -1,0 +1,23 @@
+{
+  "title": "Chuyển đổi chữ Hán giản thể và phồn thể",
+  "tagline": "Chuyển đổi văn bản tiếng Trung giữa chữ giản thể và phồn thể.",
+  "language": "Ngôn ngữ",
+  "darkMode": "Chế độ tối",
+  "convertTo": "Chuyển sang",
+  "automatic": "Tự động",
+  "traditional": "Tiếng Trung phồn thể",
+  "simplified": "Tiếng Trung giản thể",
+  "input": "Văn bản tiếng Trung",
+  "inputPlaceholder": "Nhập hoặc dán văn bản tiếng Trung",
+  "example": "Ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "usage": "Dùng trong mã của bạn",
+  "docs": "Tài liệu",
+  "privacy": "Văn bản của bạn chỉ nằm trong trình duyệt của bạn.",
+  "privacyLink": "Quyền riêng tư",
+  "source": "Mã nguồn",
+  "issues": "Báo cáo sự cố",
+  "version": "Phiên bản:"
+}
