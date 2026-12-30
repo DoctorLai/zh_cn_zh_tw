@@ -1,0 +1,23 @@
+{
+  "title": "Konverter Mandarin Sederhana dan Tradisional",
+  "tagline": "Ubah teks Mandarin antara aksara sederhana dan tradisional.",
+  "language": "Bahasa",
+  "darkMode": "Mode gelap",
+  "convertTo": "Ubah ke",
+  "automatic": "Otomatis",
+  "traditional": "Mandarin Tradisional",
+  "simplified": "Mandarin Sederhana",
+  "input": "Teks Mandarin",
+  "inputPlaceholder": "Ketik atau tempel teks Mandarin",
+  "example": "Contoh",
+  "clear": "Hapus",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "usage": "Gunakan dalam kode Anda",
+  "docs": "Dokumentasi",
+  "privacy": "Teks Anda tetap berada di browser Anda.",
+  "privacyLink": "Privasi",
+  "source": "Kode sumber",
+  "issues": "Laporkan masalah",
+  "version": "Versi:"
+}

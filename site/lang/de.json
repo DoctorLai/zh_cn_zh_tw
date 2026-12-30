@@ -1,0 +1,23 @@
+{
+  "title": "Vereinfachtes und traditionelles Chinesisch umwandeln",
+  "tagline": "Wandelt chinesische Texte zwischen vereinfachten und traditionellen Schriftzeichen um.",
+  "language": "Sprache",
+  "darkMode": "Dunkles Design",
+  "convertTo": "Umwandeln in",
+  "automatic": "Automatisch",
+  "traditional": "Traditionelles Chinesisch",
+  "simplified": "Vereinfachtes Chinesisch",
+  "input": "Chinesischer Text",
+  "inputPlaceholder": "Chinesischen Text eingeben oder einfügen",
+  "example": "Beispiel",
+  "clear": "Leeren",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "usage": "Im eigenen Code verwenden",
+  "docs": "Dokumentation",
+  "privacy": "Ihr Text bleibt in Ihrem Browser.",
+  "privacyLink": "Datenschutz",
+  "source": "Quellcode",
+  "issues": "Problem melden",
+  "version": "Version:"
+}

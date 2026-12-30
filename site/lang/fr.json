@@ -1,0 +1,23 @@
+{
+  "title": "Convertisseur chinois simplifié et traditionnel",
+  "tagline": "Convertissez du texte chinois entre caractères simplifiés et traditionnels.",
+  "language": "Langue",
+  "darkMode": "Mode sombre",
+  "convertTo": "Convertir en",
+  "automatic": "Automatique",
+  "traditional": "Chinois traditionnel",
+  "simplified": "Chinois simplifié",
+  "input": "Texte chinois",
+  "inputPlaceholder": "Saisissez ou collez du texte chinois",
+  "example": "Exemple",
+  "clear": "Effacer",
+  "copy": "Copier",
+  "copied": "Copié",
+  "usage": "Utilisez-le dans votre code",
+  "docs": "Documentation",
+  "privacy": "Votre texte reste dans votre navigateur.",
+  "privacyLink": "Confidentialité",
+  "source": "Code source",
+  "issues": "Signaler un problème",
+  "version": "Version :"
+}

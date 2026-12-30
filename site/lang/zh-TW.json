@@ -1,0 +1,23 @@
+{
+  "title": "簡體繁體轉換",
+  "tagline": "在簡體中文和繁體中文之間轉換文字。",
+  "language": "語言",
+  "darkMode": "深色模式",
+  "convertTo": "轉換為",
+  "automatic": "自動",
+  "traditional": "繁體中文",
+  "simplified": "簡體中文",
+  "input": "中文文字",
+  "inputPlaceholder": "輸入或貼上中文文字",
+  "example": "範例",
+  "clear": "清除",
+  "copy": "複製",
+  "copied": "已複製",
+  "usage": "在程式碼中使用",
+  "docs": "說明文件",
+  "privacy": "您的文字只會保留在瀏覽器中。",
+  "privacyLink": "隱私權",
+  "source": "原始碼",
+  "issues": "回報問題",
+  "version": "版本："
+}

@@ -1,39 +1,76 @@
 {
   "name": "zh_cn_zh_tw",
-  "version": "1.0.7",
-  "description": "NodeJs Library to convert between Simplified Chinese (zh-cn) and Traditional Chinese (zh-tw)",
-  "main": "index.js",
-  "scripts": {
-    "test": "mocha"
+  "version": "1.1.0",
+  "description": "Convert between Simplified Chinese (zh-CN) and Traditional Chinese (zh-TW) in Node.js, the browser or the terminal, word by word and without dependencies",
+  "keywords": [
+    "chinese",
+    "simplified-chinese",
+    "traditional-chinese",
+    "simplified",
+    "traditional",
+    "zh-cn",
+    "zh-tw",
+    "hanzi",
+    "converter",
+    "taiwan",
+    "简体",
+    "繁体",
+    "简繁转换",
+    "繁簡轉換",
+    "cli"
+  ],
+  "homepage": "https://doctorlai.github.io/zh_cn_zh_tw/",
+  "bugs": {
+    "url": "https://github.com/DoctorLai/zh_cn_zh_tw/issues"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/DoctorLai/zh_cn_zh_tw.git"
   },
-  "keywords": [
-    "chinese",
-    "simplified",
-    "chinese",
-    "traditional",
-    "chinese",
-    "zh-cn",
-    "zh-tw"
-  ],
-  "author": "justyy <dr.zhihua.lai@gmail.com> (https://helloacm.com)",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/DoctorLai/zh_cn_zh_tw/issues"
+  "author": "justyy <dr.zhihua.lai@gmail.com> (https://helloacm.com)",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "zh_cn_zh_tw": "bin/zh_cn_zh_tw.js"
   },
-  "homepage": "https://github.com/DoctorLai/zh_cn_zh_tw#readme",
-  "dependencies": {},
+  "files": [
+    "bin/",
+    "data/",
+    "lib/",
+    "index.d.ts",
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run coverage && npm run build && npm run smoke",
+    "ci": "npm ci && npm run check",
+    "coverage": "vitest run --coverage",
+    "dev": "node scripts/build.mjs --serve",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix .",
+    "prepublishOnly": "npm run check",
+    "smoke": "node scripts/smoke.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc"
+  },
   "devDependencies": {
-    "chai": "^4.1.2",
-    "mocha": "^12.0.3"
-  },
-  "licenses": [
-    {
-      "type": "MIT",
-      "url": "https://github.com/brentertz/scapegoat/blob/master/LICENSE-MIT"
-    }
-  ]
+    "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "happy-dom": "^21.0.4",
+    "marked": "^18.4.5",
+    "marked-gfm-heading-id": "^4.1.5",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
 }

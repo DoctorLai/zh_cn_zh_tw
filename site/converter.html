@@ -1,0 +1,74 @@
+<header>
+  <div>
+    <h1>{{title}}</h1>
+    <p>{{tagline}}</p>
+  </div>
+  <div class="toolbar">
+    <label>
+      {{language}}
+      <select id="language" autocomplete="off">
+        {{languageOptions}}
+      </select>
+    </label>
+    <button id="theme" type="button">{{darkMode}}</button>
+  </div>
+</header>
+
+<main>
+  <noscript>
+    <p lang="en">This page needs JavaScript to convert text.</p>
+  </noscript>
+
+  <label class="target">
+    {{convertTo}}
+    <select id="target" autocomplete="off">
+      <option value="auto">{{automatic}}</option>
+      <option value="zh-TW">{{traditional}}</option>
+      <option value="zh-CN">{{simplified}}</option>
+    </select>
+  </label>
+
+  <div class="panes">
+    <section>
+      <label for="input">{{input}}</label>
+      <textarea
+        id="input"
+        lang="zh"
+        dir="auto"
+        rows="6"
+        spellcheck="false"
+        placeholder="{{inputPlaceholder}}"
+      ></textarea>
+      <div class="actions">
+        <button id="example" type="button">{{example}}</button>
+        <button id="clear" type="button">{{clear}}</button>
+      </div>
+    </section>
+    <section>
+      <label id="output-label" for="output">{{traditional}}</label>
+      <textarea
+        id="output"
+        lang="zh-TW"
+        dir="auto"
+        rows="6"
+        spellcheck="false"
+        readonly
+      ></textarea>
+      <div class="actions">
+        <button id="copy" class="primary" type="button">{{copy}}</button>
+        <span id="status" role="status" data-copied="{{copied}}"></span>
+      </div>
+    </section>
+  </div>
+  <p>{{privacy}}</p>
+
+  <h2>{{usage}}</h2>
+  <pre dir="ltr"><code>npm install zh_cn_zh_tw</code></pre>
+  <pre
+    dir="ltr"
+  ><code>const { <span class="function">convertToTraditionalChinese</span> } = require("zh_cn_zh_tw");
+
+<span class="function">convertToTraditionalChinese</span>(text);</code></pre>
+  <p><a href="{{root}}docs.html">{{docs}}</a></p>
+</main>
+<script src="{{root}}main.js" defer></script>
