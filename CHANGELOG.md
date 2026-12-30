@@ -25,8 +25,8 @@ characters before, and now it does in 1 of 1,100. This does not count variants s
 - `detectChinese()` tells whether a text is in Simplified or Traditional Chinese.
 - The `zh_cn_zh_tw` command.
 - TypeScript types.
-- A [website](https://doctorlai.github.io/zh_cn_zh_tw/) with a converter in 25 languages and the
-  documentation.
+- A [website](https://doctorlai.github.io/zh_cn_zh_tw/) with a converter in 25 languages, documentation
+  and a [privacy notice](PRIVACY.md) with opt-outs for Google Analytics and personalized ads.
 
 ### Changed
 

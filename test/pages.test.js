@@ -55,12 +55,35 @@ test("every page shows the version", () => {
   }
 });
 
-// PRIVACY.md promises this.
-test("no page loads anything from other websites", () => {
+test("previews load no third-party resources by default", () => {
   for (const { html } of pages) {
     expect(html).not.toMatch(/ src="(\w+:|\/\/)/);
     expect(html).not.toMatch(/<link rel="(stylesheet|icon)" href="\w+:/);
   }
+});
+
+test("the deployed converter and docs load Google tags, but the privacy notice does not", async () => {
+  const adsenseClient = "ca-pub-0123456789012345";
+  const deployed = await renderPages("", { analytics: true, adsenseClient });
+  for (const { path, html } of deployed) {
+    if (path === "privacy.html") {
+      expect(html).not.toMatch(/ src="https:/);
+      expect(html).toContain(
+        'href="https://adssettings.google.com/partnerads"',
+      );
+      continue;
+    }
+    expect(html).toContain('async src="https://doctorlai.github.io/ga.js"');
+    expect(html).toContain(
+      `async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}" crossorigin="anonymous"`,
+    );
+  }
+});
+
+test("a malformed publisher ID fails the build", async () => {
+  await expect(renderPages("", { adsenseClient: "invalid" })).rejects.toThrow(
+    "ADSENSE_CLIENT_ID",
+  );
 });
 
 test("the privacy notice lists every setting that the website stores", async () => {

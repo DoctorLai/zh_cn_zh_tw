@@ -94,6 +94,10 @@ setting or loads something from another website, please update `PRIVACY.md` as w
 
 The footer shows the date and the hash of the commit that the website was built from.
 
+Local builds omit Google tags by default. In the [Pages workflow](.github/workflows/deploy.yaml),
+set `GOOGLE_ANALYTICS` to `"false"` to disable Analytics. Set `ADSENSE_CLIENT_ID` to your publisher ID
+or `""` to disable ads. The privacy page never loads either tag.
+
 ## Pull requests
 
 Create a branch, commit your changes and open a pull request against `main`. CI runs the checks and

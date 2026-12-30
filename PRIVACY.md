@@ -1,6 +1,6 @@
 # Privacy
 
-Your text never leaves your device, and nothing collects data about you.
+The converter processes text on your device. It does not send your input or output to a server.
 
 ## The package and the command
 
@@ -9,11 +9,8 @@ statistics.
 
 ## The website
 
-<https://doctorlai.github.io/zh_cn_zh_tw/> converts text in your browser. It neither stores your text
-nor sends it anywhere. It has no cookies, no ads and no analytics, and loads nothing from other
-websites.
-
-The website remembers your settings in the local storage of your browser, under these names:
+The [online converter](https://doctorlai.github.io/zh_cn_zh_tw/) saves only these settings in your
+browser's local storage, not the text you enter:
 
 | Name                   | Content                             |
 | ---------------------- | ----------------------------------- |
@@ -27,6 +24,20 @@ The website is hosted on GitHub Pages. The [GitHub Privacy Statement][] describe
 the IP addresses of visitors.
 
 [GitHub Privacy Statement]: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+## Google Analytics and advertising cookies
+
+The hosted converter and documentation use Google Analytics to measure visits and Google AdSense
+to show ads. This privacy page loads neither. Your browser sends Google information such as the page
+URL and your IP address. [How Google uses this information](https://policies.google.com/technologies/partner-sites).
+
+Google and other advertising partners may read or set cookies to show and measure ads based on your
+visits to this and other websites.
+
+- Turn off personalized ads in [Google's partner ad settings](https://adssettings.google.com/partnerads).
+  You may still see non-personalized ads.
+- Opt out of personalized ads from participating vendors through [YourAdChoices](https://youradchoices.com/control).
+- To opt out of Google Analytics, install [Google's browser add-on](https://tools.google.com/dlpage/gaoptout).
 
 ## Questions
 

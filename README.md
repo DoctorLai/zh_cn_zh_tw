@@ -9,7 +9,6 @@
 [![Privacy policy](https://img.shields.io/badge/privacy-policy-blue)](PRIVACY.md)
 [![Code style: Prettier](https://img.shields.io/badge/code_style-prettier-ff69b4?logo=prettier)](https://prettier.io)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/DoctorLai/zh_cn_zh_tw)
 
 <details>
 <summary>Repository activity and languages</summary>
@@ -43,10 +42,11 @@ convertToSimplifiedChinese("發現乾淨的頭髮"); // "发现干净的头发"
 [Try it in your browser](https://doctorlai.github.io/zh_cn_zh_tw/) |
 [简体中文](https://doctorlai.github.io/zh_cn_zh_tw/zh-CN/) |
 [繁體中文](https://doctorlai.github.io/zh_cn_zh_tw/zh-TW/) |
-[Documentation](https://doctorlai.github.io/zh_cn_zh_tw/docs.html)
+[Documentation](https://doctorlai.github.io/zh_cn_zh_tw/docs.html) |
+[Ask DeepWiki](https://deepwiki.com/DoctorLai/zh_cn_zh_tw)
 
 - Looks at words, not only at characters: 发 becomes 髮 in 头发 (hair), but 發 in 发现 (to discover).
-- Knows 3,200 traditional characters and 1,700 words, and writes them like people in Taiwan do.
+- Covers 3,200 traditional character forms and over 1,700 word exceptions, using Taiwan conventions.
 - Tells you whether a text is in Simplified or Traditional Chinese.
 - Has no dependencies and works offline.
 - Comes with TypeScript types and a command.
@@ -183,7 +183,7 @@ other commands and explains how to change the dictionaries or add a translation.
 - [CHANGELOG.md](CHANGELOG.md): what changed in each version
 - [SUPPORT.md](SUPPORT.md): where to ask questions, and how to support the project
 - [SECURITY.md](SECURITY.md): how to report a vulnerability
-- [PRIVACY.md](PRIVACY.md): what the package and the website do with your data
+- [PRIVACY.md](PRIVACY.md): how the website uses Google Analytics and AdSense, and how to opt out
 
 By the same author:
 

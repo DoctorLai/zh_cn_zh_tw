@@ -30,9 +30,10 @@ const DOCUMENTS = {
 /**
  * Returns the path and the HTML of every page.
  */
-export async function renderPages(version) {
+export async function renderPages(version, services = {}) {
   const layout = await read("site/layout.html");
   const converter = await read("site/converter.html");
+  const googleTags = renderGoogleTags(services);
   const pages = [];
 
   function addPage(path, messages, values) {
@@ -42,6 +43,7 @@ export async function renderPages(version) {
       url: homepage + path,
       keywords: escapeHtml(keywords.join(", ")),
       revision: version,
+      googleTags: path === DOCUMENTS["PRIVACY.md"].path ? "" : googleTags,
       ...values,
     };
     const body = values.body ?? fill(converter, page);
@@ -74,6 +76,26 @@ export async function renderPages(version) {
   }
 
   return pages;
+}
+
+function renderGoogleTags({ analytics, adsenseClient }) {
+  const tags = [];
+  if (analytics) {
+    tags.push(
+      '<script async src="https://doctorlai.github.io/ga.js"></script>',
+    );
+  }
+  if (adsenseClient) {
+    if (!/^ca-pub-\d{16}$/.test(adsenseClient)) {
+      throw new Error(
+        "ADSENSE_CLIENT_ID must be ca-pub- followed by 16 digits",
+      );
+    }
+    tags.push(
+      `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}" crossorigin="anonymous"></script>`,
+    );
+  }
+  return tags.join("\n    ");
 }
 
 export function renderSitemap(pages) {

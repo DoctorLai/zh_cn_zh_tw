@@ -22,7 +22,10 @@ export function getVersion() {
 }
 
 export async function build(output = OUTPUT) {
-  const pages = await renderPages(getVersion());
+  const pages = await renderPages(getVersion(), {
+    analytics: process.env.GOOGLE_ANALYTICS === "true",
+    adsenseClient: process.env.ADSENSE_CLIENT_ID,
+  });
 
   await rm(output, { recursive: true, force: true });
   for (const { path, html } of pages) {
