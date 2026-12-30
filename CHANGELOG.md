@@ -6,9 +6,11 @@ follow [Semantic Versioning][].
 [Keep a Changelog]: https://keepachangelog.com/en/1.1.0/
 [Semantic Versioning]: https://semver.org/spec/v2.0.0.html
 
-## [1.1.0] - 2026-12-30
+## [1.1.1] - 2026-12-30
 
-The two functions work as before, but they convert many texts better, so their output changes. In 17
+This includes the changes prepared for 1.1.0, which was not published to npm.
+
+Both converters still accept a single string, but some results differ from 1.0.7. In 17
 million characters from web pages, `convertToTraditionalChinese()` differed from [OpenCC][] in 1 of 98
 characters before, and now it does in 1 of 1,100. This does not count variants such as 台 and 臺.
 
@@ -24,7 +26,7 @@ characters before, and now it does in 1 of 1,100. This does not count variants s
 - The option `words` replaces words in your own way.
 - `detectChinese()` tells whether a text is in Simplified or Traditional Chinese.
 - The `zh_cn_zh_tw` command.
-- TypeScript types.
+- TypeScript declarations that support passing either converter directly to `Array.map`.
 - A [website](https://doctorlai.github.io/zh_cn_zh_tw/) with a converter in 25 languages, documentation
   and a [privacy notice](PRIVACY.md) with opt-outs for Google Analytics and personalized ads.
 
@@ -89,7 +91,7 @@ characters before, and now it does in 1 of 1,100. This does not count variants s
 
 - First version.
 
-[1.1.0]: https://www.npmjs.com/package/zh_cn_zh_tw/v/1.1.0
+[1.1.1]: https://www.npmjs.com/package/zh_cn_zh_tw/v/1.1.1
 [1.0.7]: https://www.npmjs.com/package/zh_cn_zh_tw/v/1.0.7
 [1.0.6]: https://www.npmjs.com/package/zh_cn_zh_tw/v/1.0.6
 [1.0.5]: https://www.npmjs.com/package/zh_cn_zh_tw/v/1.0.5

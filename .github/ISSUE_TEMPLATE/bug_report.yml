@@ -33,6 +33,6 @@ body:
     attributes:
       label: Versions
       description: The version of zh_cn_zh_tw, and of Node.js or your browser.
-      placeholder: zh_cn_zh_tw 1.1.0, Node.js 26.0.0
+      placeholder: zh_cn_zh_tw 1.1.1, Node.js 26.0.0
     validations:
       required: true
